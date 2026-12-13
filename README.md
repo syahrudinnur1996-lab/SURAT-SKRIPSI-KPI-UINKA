@@ -20,3 +20,6 @@ Aplikasi manajemen dan pembuatan surat akademik Program Studi Komunikasi dan Pen
    npx cap sync
    npx cap open android
    ```
+
+## Kop Surat Resmi
+Pratinjau surat otomatis menggunakan kop surat Universitas Islam An-Nadwah Kuala Tungkal berdasarkan contoh dokumen resmi, termasuk identitas Fakultas Hukum dan Komunikasi Islam serta Program Studi Komunikasi dan Penyiaran Islam. Logo disimpan pada `public/logo-uinka.png`.
